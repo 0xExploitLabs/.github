@@ -13,11 +13,9 @@ We publish research built from real captures, and we are building tools that kee
 
 ## What is here today
 
+- **Findingsmith.** A free, open source [pentest report generator](https://findingsmith.0xexploitlabs.org). You write findings in Markdown, score them with CVSS 3.1 or 4.0 and download a typeset PDF. It runs in your browser with no account, and an AI agent can write the findings through its [MCP server](https://findingsmith.0xexploitlabs.org/mcp/). It has no team features, Word export or scanner import. The source is in [findingsmith](https://github.com/0xExploitLabs/findingsmith).
 - **Research.** 17 long-form posts on [0xexploitlabs.org](https://0xexploitlabs.org/blog), each written from real lab captures and checked against primary sources.
 - **Every claim is sourced.** Each fact in our research links to where it came from, and anything we could not confirm is labelled as such.
-
-> [!NOTE]
-> There are no public tools in this organization yet. When something ships, it shows up here first, with its limits stated.
 
 ## Authorized use only
 
